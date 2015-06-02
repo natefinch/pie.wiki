@@ -4,4 +4,4 @@ Not at all. The implementation of rpc.Server creates a goroutine for every reque
 
 ##### I never get a response from a plugin in Python/C++ etc
 
-Some users have reported having trouble with the fact that Go's message ids start at 0, and other libraries assume ids start at 1.  This is a good place to start looking.
+Some users have reported having trouble with the fact that Go's RPC message ids start at 0, and other libraries assume ids start at 1.  This is a good place to start looking.
